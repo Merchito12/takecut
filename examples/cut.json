@@ -1,0 +1,11 @@
+{
+  "fps": 30,
+  "clips": {
+    "intro": { "media": "intro.mov", "transcript": "intro.json" }
+  },
+  "segments": [
+    { "id": "hook", "clip": "intro", "start": "Most demos", "end": "on Monday", "gap": 0.5 },
+    { "id": "fix", "clip": "intro", "start": "Here is", "end": "the fix", "after": 21.5,
+      "text": "Here is how we fix it." }
+  ]
+}
